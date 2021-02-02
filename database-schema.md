@@ -1,0 +1,1 @@
+https://drawsql.app/app-academy-15/diagrams/insecurity#
