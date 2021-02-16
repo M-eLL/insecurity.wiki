@@ -12,14 +12,12 @@
 ## protected entries
 * Each entry is password protected
 
-## categories
-* Users can tag/categorize each entry (work, school, relationships, etc...)
+## Panic mode
+* Limited number of password attempts before landing on a panic page
+* Must enter session password to exit panic page
 
-## Badges
-* Badges for post streaks && milestones etc
-
+## Timed decryption
+* algorithm to determine the length of visibility based on character count of each entry
 
 ## Bonus Features
-* Forum where users can post their entries anonymously
-* Expiration dates for posts on forum
-* Users can react to posts in the public forum with validating buttons
+* Feelings vault - where entries end up when panic mode is triggered
